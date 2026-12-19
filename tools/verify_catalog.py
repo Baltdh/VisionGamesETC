@@ -13,6 +13,31 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ALLOWED_EXT = {".task", ".tflite", ".json", ".png", ".webp", ".ogg", ".txt"}
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{0,39}$")
+ENGINES = {"forest-trail", "neon-arena", "mini"}
+
+
+def check_game(pack: dict, root: pathlib.Path) -> None:
+    """Pacote de jogo: game.json declarativo que o motor do app lê (nada executável)."""
+    pid = pack["id"]
+    files = {f["path"] for f in pack["files"]}
+    manifest_path = f"packs/{pid}/game.json"
+    if manifest_path not in files:
+        fail(f"{pid}: falta {manifest_path}")
+    m = json.loads((root / manifest_path).read_text(encoding="utf-8"))
+    if m.get("format") != 1:
+        fail(f"{pid}: game.json format precisa ser 1")
+    if "game-" + str(m.get("id")) != pid:
+        fail(f"{pid}: id do game.json ({m.get('id')}) não bate")
+    if m.get("version") != pack["version"]:
+        fail(f"{pid}: version do game.json diferente do catálogo")
+    if m.get("engine") not in ENGINES:
+        fail(f"{pid}: engine desconhecido: {m.get('engine')}")
+    how = m.get("howToPlay")
+    if not isinstance(how, list) or not how or not all(isinstance(x, str) and x for x in how):
+        fail(f"{pid}: howToPlay precisa ser lista de textos")
+    for asset in m.get("assets", []):
+        if f"packs/{pid}/{asset}" not in files:
+            fail(f"{pid}: asset {asset} não está nos arquivos do pacote")
 
 
 def fail(msg: str) -> None:
@@ -54,6 +79,8 @@ def main() -> None:
                 fail(f"{rel}: sha256 {digest} != {f.get('sha256')}")
             listed.add(rel)
             print(f"ok  {rel}  {len(data)} bytes")
+        if pack.get("kind") == "game":
+            check_game(pack, ROOT)
     extra = sorted(
         str(p.relative_to(ROOT)) for p in (ROOT / "packs").rglob("*") if p.is_file()
     )

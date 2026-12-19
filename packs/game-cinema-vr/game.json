@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "id": "cinema-vr",
+  "version": 1,
+  "engine": "mini",
+  "title": "Cine VR",
+  "tagline": "Tela grande para vídeos na sua VR Box",
+  "howToPlay": [
+    "O filme começou! Pince as pipocas que pulam do balde"
+  ],
+  "assets": []
+}

@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "id": "sky-lounge",
+  "version": 1,
+  "engine": "mini",
+  "title": "Lounge Celeste",
+  "tagline": "Ponto de encontro com vista para a Terra",
+  "howToPlay": [
+    "Relaxe. Pince as lanternas que sobem (douradas valem 5)"
+  ],
+  "assets": []
+}

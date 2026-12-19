@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "id": "rhythm-hands",
+  "version": 1,
+  "engine": "mini",
+  "title": "Ritmo nas Mãos",
+  "tagline": "Acerte as notas com pinças no tempo",
+  "howToPlay": [
+    "Aponte para a pista e pince quando a nota chegar no anel"
+  ],
+  "assets": []
+}

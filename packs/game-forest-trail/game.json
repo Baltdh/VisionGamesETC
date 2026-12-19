@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "id": "forest-trail",
+  "version": 1,
+  "engine": "forest-trail",
+  "title": "Trilha da Floresta",
+  "tagline": "Caminhada relaxante entre árvores gigantes",
+  "howToPlay": [
+    "Andar: botão Andar, ✌ com a mão (segure um instante) ou olhe para os pés",
+    "Pegar: pince ou feche a mão sobre frutas, gravetos, pedras e peixes",
+    "Armas: faça lança ou porrete na mochila e troque no botão da arma (vai para a mão)",
+    "Lança: feche a mão mirando o bicho e abra rápido · Porrete: feche e balance perto",
+    "Coma, beba e durma na casinha à noite: fome e sede tiram vida",
+    "O mundo é livre: vá para qualquer lado · a bússola nos pés aponta para casa",
+    "Lobos rondam o mato à noite: fique perto da fogueira ou leve a lança"
+  ],
+  "assets": []
+}

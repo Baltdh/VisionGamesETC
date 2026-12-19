@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "id": "light-painter",
+  "version": 1,
+  "engine": "mini",
+  "title": "Pintor de Luz",
+  "tagline": "Desenhe no ar com a ponta do dedo",
+  "howToPlay": [
+    "Segure a pinça para desenhar no ar · Varra: cor · Feche a mão: desfaz"
+  ],
+  "assets": []
+}

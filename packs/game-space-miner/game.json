@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "id": "space-miner",
+  "version": 1,
+  "engine": "mini",
+  "title": "Minerador Espacial",
+  "tagline": "Colete cristais em asteroides",
+  "howToPlay": [
+    "Pince os cristais azuis. Os vermelhos explodem!"
+  ],
+  "assets": []
+}

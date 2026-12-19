@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "id": "blade-dojo",
+  "version": 1,
+  "engine": "mini",
+  "title": "Dojo da Lâmina",
+  "tagline": "Treino de facão com gestos de empunhadura",
+  "howToPlay": [
+    "Varra a mão na direção da seta (ou toque o bloco)"
+  ],
+  "assets": []
+}

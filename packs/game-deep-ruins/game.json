@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "id": "deep-ruins",
+  "version": 1,
+  "engine": "mini",
+  "title": "Ruínas Profundas",
+  "tagline": "Explore templos submersos com lanterna",
+  "howToPlay": [
+    "A lanterna segue sua cabeça. Ilumine e pince as relíquias"
+  ],
+  "assets": []
+}

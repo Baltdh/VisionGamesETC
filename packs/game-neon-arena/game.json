@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "id": "neon-arena",
+  "version": 1,
+  "engine": "neon-arena",
+  "title": "Neon Arena",
+  "tagline": "Arena de reflexos com as mãos livres",
+  "howToPlay": [
+    "Pince, agarre ou varra os alvos conforme a cor de cada um",
+    "Acertos seguidos sobem o combo e multiplicam os pontos"
+  ],
+  "assets": []
+}

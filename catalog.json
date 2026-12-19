@@ -31,6 +31,276 @@
           "sha256": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff"
         }
       ]
+    },
+    {
+      "id": "game-forest-trail",
+      "version": 1,
+      "kind": "game",
+      "title": "Trilha da Floresta",
+      "description": "Conteúdo do jogo Trilha da Floresta. O motor já vem no app.",
+      "license": "Vr-Display",
+      "files": [
+        {
+          "path": "packs/game-forest-trail/game.json",
+          "bytes": 800,
+          "sha256": "ff77bfb7615843774bf3b7e6afb02f4b329e82474d1593a907db366550dbf0df"
+        }
+      ]
+    },
+    {
+      "id": "game-neon-arena",
+      "version": 1,
+      "kind": "game",
+      "title": "Neon Arena",
+      "description": "Conteúdo do jogo Neon Arena. O motor já vem no app.",
+      "license": "Vr-Display",
+      "files": [
+        {
+          "path": "packs/game-neon-arena/game.json",
+          "bytes": 325,
+          "sha256": "54780bb8e64ea1f2ed9952b88ad95ad099c7e5d4141db641423aa1d32c627627"
+        }
+      ]
+    },
+    {
+      "id": "game-orbital-run",
+      "version": 1,
+      "kind": "game",
+      "title": "Corrida Orbital",
+      "description": "Conteúdo do jogo Corrida Orbital. O motor já vem no app.",
+      "license": "Vr-Display",
+      "files": [
+        {
+          "path": "packs/game-orbital-run/game.json",
+          "bytes": 242,
+          "sha256": "7a64708b788c2c1ecb08a3f0d74323ec50f362daded9bfb97d31dd76a8aba363"
+        }
+      ]
+    },
+    {
+      "id": "game-deep-ruins",
+      "version": 1,
+      "kind": "game",
+      "title": "Ruínas Profundas",
+      "description": "Conteúdo do jogo Ruínas Profundas. O motor já vem no app.",
+      "license": "Vr-Display",
+      "files": [
+        {
+          "path": "packs/game-deep-ruins/game.json",
+          "bytes": 267,
+          "sha256": "2e8ca4ce686d539ef6dbb760264fcf1d93de2637a13fcc7138305e82d76fb026"
+        }
+      ]
+    },
+    {
+      "id": "game-sky-lounge",
+      "version": 1,
+      "kind": "game",
+      "title": "Lounge Celeste",
+      "description": "Conteúdo do jogo Lounge Celeste. O motor já vem no app.",
+      "license": "Vr-Display",
+      "files": [
+        {
+          "path": "packs/game-sky-lounge/game.json",
+          "bytes": 262,
+          "sha256": "96a1d926d6dfe444a1a5807f3bc2252922b414f6729aaafc4dd9b7d2374d5ead"
+        }
+      ]
+    },
+    {
+      "id": "game-blade-dojo",
+      "version": 1,
+      "kind": "game",
+      "title": "Dojo da Lâmina",
+      "description": "Conteúdo do jogo Dojo da Lâmina. O motor já vem no app.",
+      "license": "Vr-Display",
+      "files": [
+        {
+          "path": "packs/game-blade-dojo/game.json",
+          "bytes": 262,
+          "sha256": "2502e8b1c764dbb7eae280f5da0e49b2576f6f355874bc4e1aa22a5e129daa8b"
+        }
+      ]
+    },
+    {
+      "id": "game-pixel-builder",
+      "version": 1,
+      "kind": "game",
+      "title": "Construtor de Blocos",
+      "description": "Conteúdo do jogo Construtor de Blocos. O motor já vem no app.",
+      "license": "Vr-Display",
+      "files": [
+        {
+          "path": "packs/game-pixel-builder/game.json",
+          "bytes": 267,
+          "sha256": "24c5e8c6fcf1b061cc8f3656555eefde9c4b2ad82ad0d4210590130b8fcf3752"
+        }
+      ]
+    },
+    {
+      "id": "game-parkour-towers",
+      "version": 1,
+      "kind": "game",
+      "title": "Torres do Parkour",
+      "description": "Conteúdo do jogo Torres do Parkour. O motor já vem no app.",
+      "license": "Vr-Display",
+      "files": [
+        {
+          "path": "packs/game-parkour-towers/game.json",
+          "bytes": 253,
+          "sha256": "30969b44dc9977f30c1d3572455a06199279b818da0f7c87b8757de4151ee2c2"
+        }
+      ]
+    },
+    {
+      "id": "game-cinema-vr",
+      "version": 1,
+      "kind": "game",
+      "title": "Cine VR",
+      "description": "Conteúdo do jogo Cine VR. O motor já vem no app.",
+      "license": "Vr-Display",
+      "files": [
+        {
+          "path": "packs/game-cinema-vr/game.json",
+          "bytes": 250,
+          "sha256": "0216b565e54dc6b0a2c92c5814b17fa2a87a595088f85a788eba043c343bd6d6"
+        }
+      ]
+    },
+    {
+      "id": "game-rhythm-hands",
+      "version": 1,
+      "kind": "game",
+      "title": "Ritmo nas Mãos",
+      "description": "Conteúdo do jogo Ritmo nas Mãos. O motor já vem no app.",
+      "license": "Vr-Display",
+      "files": [
+        {
+          "path": "packs/game-rhythm-hands/game.json",
+          "bytes": 262,
+          "sha256": "8c304a2f93f745d51931aafe340ca0f4cfbdcbf08737078dce146bd60e53a563"
+        }
+      ]
+    },
+    {
+      "id": "game-museum-hall",
+      "version": 1,
+      "kind": "game",
+      "title": "Salão do Museu",
+      "description": "Conteúdo do jogo Salão do Museu. O motor já vem no app.",
+      "license": "Vr-Display",
+      "files": [
+        {
+          "path": "packs/game-museum-hall/game.json",
+          "bytes": 246,
+          "sha256": "8765fcc533393ae5f2c581d289a98be54cc57dfa5d0aa083be0f830c8b8c8aea"
+        }
+      ]
+    },
+    {
+      "id": "game-party-room",
+      "version": 1,
+      "kind": "game",
+      "title": "Sala de Festa",
+      "description": "Conteúdo do jogo Sala de Festa. O motor já vem no app.",
+      "license": "Vr-Display",
+      "files": [
+        {
+          "path": "packs/game-party-room/game.json",
+          "bytes": 261,
+          "sha256": "4426bb89b8a5c67114808c6fc5f8bde881d0c4e6b97ad00365e50205cedbd49b"
+        }
+      ]
+    },
+    {
+      "id": "game-terrain-kit",
+      "version": 1,
+      "kind": "game",
+      "title": "Kit de Terreno",
+      "description": "Conteúdo do jogo Kit de Terreno. O motor já vem no app.",
+      "license": "Vr-Display",
+      "files": [
+        {
+          "path": "packs/game-terrain-kit/game.json",
+          "bytes": 271,
+          "sha256": "9b64bb75ce7e38a15b4d63a756b35a4784ffce75c7e0d83b87be5c95ef00c4a5"
+        }
+      ]
+    },
+    {
+      "id": "game-space-miner",
+      "version": 1,
+      "kind": "game",
+      "title": "Minerador Espacial",
+      "description": "Conteúdo do jogo Minerador Espacial. O motor já vem no app.",
+      "license": "Vr-Display",
+      "files": [
+        {
+          "path": "packs/game-space-miner/game.json",
+          "bytes": 248,
+          "sha256": "9df0ec42f4aff72d00f63ce8d9df6c39a93257b54c26eddeb9e0141816322b30"
+        }
+      ]
+    },
+    {
+      "id": "game-tape-measure",
+      "version": 1,
+      "kind": "game",
+      "title": "Trena VR",
+      "description": "Conteúdo do jogo Trena VR. O motor já vem no app.",
+      "license": "Vr-Display",
+      "files": [
+        {
+          "path": "packs/game-tape-measure/game.json",
+          "bytes": 243,
+          "sha256": "aee250e978032227af39359d95c1345baad8394c353e53f04f819ccfa08aa6ea"
+        }
+      ]
+    },
+    {
+      "id": "game-lava-escape",
+      "version": 1,
+      "kind": "game",
+      "title": "Fuga da Lava",
+      "description": "Conteúdo do jogo Fuga da Lava. O motor já vem no app.",
+      "license": "Vr-Display",
+      "files": [
+        {
+          "path": "packs/game-lava-escape/game.json",
+          "bytes": 245,
+          "sha256": "b272757359c4f262021eec766fbd716ef321833192ddee02db5c923492270c5c"
+        }
+      ]
+    },
+    {
+      "id": "game-chess-garden",
+      "version": 1,
+      "kind": "game",
+      "title": "Xadrez no Jardim",
+      "description": "Conteúdo do jogo Xadrez no Jardim. O motor já vem no app.",
+      "license": "Vr-Display",
+      "files": [
+        {
+          "path": "packs/game-chess-garden/game.json",
+          "bytes": 257,
+          "sha256": "47e34e3265dd45d9616988d81ea6dae4264ed3d7264bc5023d898452514ea915"
+        }
+      ]
+    },
+    {
+      "id": "game-light-painter",
+      "version": 1,
+      "kind": "game",
+      "title": "Pintor de Luz",
+      "description": "Conteúdo do jogo Pintor de Luz. O motor já vem no app.",
+      "license": "Vr-Display",
+      "files": [
+        {
+          "path": "packs/game-light-painter/game.json",
+          "bytes": 275,
+          "sha256": "edc21544f7eb2ff5b4e7a408c75a72283c68fc4af32d8958991caadd1416342f"
+        }
+      ]
     }
   ]
 }

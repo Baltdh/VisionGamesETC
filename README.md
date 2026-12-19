@@ -10,6 +10,26 @@ pela aba **Biblioteca → Conteúdo para baixar** do app.
 |---|---|---|
 | `hand-full` | Rastreio de mãos preciso (modelo completo do MediaPipe) | 7,5 MB |
 | `face` | Avatar pela foto (modelo de rosto do MediaPipe) | 3,6 MB |
+| `game-<id>` (18 jogos) | Conteúdo de cada jogo da Loja (`game.json` e, no futuro, sons, texturas e fases) | poucos KB hoje |
+
+## Jogos (como numa loja de PC)
+1. Na Loja do app a pessoa toca em **Obter** (grátis) ou **Testar grátis**.
+2. O app baixa `packs/game-<id>/` pelo Wi-Fi e instala por trás, mostrando "Instalando… %".
+   Sem Wi-Fi, fica "Aguardando Wi-Fi", ou a pessoa escolhe "Usar dados móveis".
+3. Terminou: aparece **▶ Jogar**. Na Biblioteca dá para **Desinstalar** e instalar de novo.
+
+O **motor** de cada jogo (o código) já vem no APK; daqui vem só o conteúdo. O `game.json` é
+declarativo:
+
+```json
+{"format": 1, "id": "forest-trail", "version": 1, "engine": "forest-trail",
+ "title": "...", "tagline": "...", "howToPlay": ["..."], "assets": ["sons/vento.ogg"]}
+```
+
+- `engine` tem de ser o motor daquele jogo; o app recusa outro.
+- `assets` lista arquivos do mesmo pacote, por exemplo imagens, sons ou fases em JSON.
+- Os jogos de hoje são desenhados por código, então o pacote é pequeno. Conteúdo pesado
+  de jogos novos entra aqui, e não no APK.
 
 ## Como funciona
 1. `catalog.json` lista os pacotes: id, versão, arquivos, tamanho em bytes e SHA-256.

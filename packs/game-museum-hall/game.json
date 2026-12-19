@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "id": "museum-hall",
+  "version": 1,
+  "engine": "mini",
+  "title": "Salão do Museu",
+  "tagline": "Galeria com obras em escala real",
+  "howToPlay": [
+    "Olhe para um quadro por 1,5 s para visitá-lo"
+  ],
+  "assets": []
+}

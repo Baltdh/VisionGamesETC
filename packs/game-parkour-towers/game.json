@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "id": "parkour-towers",
+  "version": 1,
+  "engine": "mini",
+  "title": "Torres do Parkour",
+  "tagline": "Suba as torres sem cair",
+  "howToPlay": [
+    "Agarre (ou pince) a alça acesa para subir. Não demore!"
+  ],
+  "assets": []
+}

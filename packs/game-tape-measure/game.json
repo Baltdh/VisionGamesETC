@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "id": "tape-measure",
+  "version": 1,
+  "engine": "mini",
+  "title": "Trena VR",
+  "tagline": "Meça objetos reais com a câmera",
+  "howToPlay": [
+    "Marque no chão dois pontos com a medida pedida"
+  ],
+  "assets": []
+}
