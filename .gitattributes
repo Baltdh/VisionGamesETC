@@ -1,0 +1,3 @@
+*.task binary
+*.tflite binary
+*.json text eol=lf

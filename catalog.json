@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "base": "https://raw.githubusercontent.com/Baltdh/VisionGamesETC/main/",
+  "packs": [
+    {
+      "id": "hand-full",
+      "version": 1,
+      "kind": "model",
+      "title": "Rastreio de mãos preciso",
+      "description": "Modelo completo de mãos do MediaPipe. Mais preciso que o leve que já vem no app, mas pesa mais no celular.",
+      "license": "Apache-2.0 (Google MediaPipe)",
+      "files": [
+        {
+          "path": "packs/hand-full/hand_landmarker.task",
+          "bytes": 7819105,
+          "sha256": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1"
+        }
+      ]
+    },
+    {
+      "id": "face",
+      "version": 1,
+      "kind": "model",
+      "title": "Avatar pela foto",
+      "description": "Modelo de rosto do MediaPipe usado para montar o avatar a partir de uma foto.",
+      "license": "Apache-2.0 (Google MediaPipe)",
+      "files": [
+        {
+          "path": "packs/face/face_landmarker.task",
+          "bytes": 3758596,
+          "sha256": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff"
+        }
+      ]
+    }
+  ]
+}
