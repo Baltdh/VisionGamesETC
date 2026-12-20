@@ -2,12 +2,12 @@
  "entries": [
   {
    "package": "com.baltdh.vrdisplay.g52test",
-   "versionCode": 493,
-   "versionName": "0.2.72-g52.169-dc2c21a",
-   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v493-com.baltdh.vrdisplay.g52test/vrdisplay-493.apk",
-   "sha256": "79fe50bedfb573c400efb08a53dba6774cdbdb7a5872903936ead96adf2e0729",
+   "versionCode": 494,
+   "versionName": "0.2.72-g52.169-6669418",
+   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v494-com.baltdh.vrdisplay.g52test/vrdisplay-494.apk",
+   "sha256": "620227ff2e871acbef890d543b7268f4af08f3f0a795729dee0738e42aa44a63",
    "size": 66225883,
-   "notes": "Versão base com atualização automática"
+   "notes": "Boas-vindas com aceitar e continuar"
   }
  ]
 }
