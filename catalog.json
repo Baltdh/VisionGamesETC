@@ -63,6 +63,21 @@
       ]
     },
     {
+      "id": "game-black-gun",
+      "version": 1,
+      "kind": "game",
+      "title": "Black Gun",
+      "description": "Conteúdo do jogo Black Gun. O motor já vem no app.",
+      "license": "Vr-Display",
+      "files": [
+        {
+          "path": "packs/game-black-gun/game.json",
+          "bytes": 502,
+          "sha256": "d3ebc052a1e13e51420adb24a79d46ac7893b4fc916fdc8577e85fb1f036cebf"
+        }
+      ]
+    },
+    {
       "id": "game-orbital-run",
       "version": 1,
       "kind": "game",

@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "id": "black-gun",
+  "version": 1,
+  "engine": "black-gun",
+  "title": "Black Gun",
+  "tagline": "Sua mão é a arma: mire com o indicador e atire baixando o polegar",
+  "howToPlay": [
+    "Faça uma arma com a mão: indicador esticado e polegar em pé; baixe o polegar para atirar",
+    "Abra a mão para recarregar; no modo controle, A ou R1 atira e X ou L1 recarrega",
+    "Derrube as sentinelas antes do anel vermelho fechar e não atire nos robôs verdes"
+  ],
+  "assets": []
+}

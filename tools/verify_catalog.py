@@ -13,7 +13,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ALLOWED_EXT = {".task", ".tflite", ".json", ".png", ".webp", ".ogg", ".txt"}
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{0,39}$")
-ENGINES = {"forest-trail", "neon-arena", "mini"}
+ENGINES = {"forest-trail", "neon-arena", "black-gun", "mini"}
 
 
 def check_game(pack: dict, root: pathlib.Path) -> None:
