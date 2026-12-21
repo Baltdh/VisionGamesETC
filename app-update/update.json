@@ -2,12 +2,12 @@
  "entries": [
   {
    "package": "com.baltdh.vrdisplay.g52test",
-   "versionCode": 495,
-   "versionName": "0.2.72-g52.169-d72dbaf",
-   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v495-com.baltdh.vrdisplay.g52test/vrdisplay-495.1.apk",
-   "sha256": "6ca057415ce093b1a5b06fbbd11d9f31248444f753cd49a22d871e7e65fef5e5",
-   "size": 66225883,
-   "notes": "Botões maiores e detalhe do jogo na loja"
+   "versionCode": 1,
+   "versionName": "0.0.1-g52.169-5e7008b",
+   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v1-com.baltdh.vrdisplay.g52test/vrdisplay-1.apk",
+   "sha256": "a1f113b1e988d048d208d124de8979bc25d45353f1a554749614a1f7ab99d16e",
+   "size": 66297922,
+   "notes": "Primeira versão com a nova chave de assinatura. Botões maiores, loja, Ajustes › Atualizações, diagnósticos a cada minuto, Forest Trail mais leve e Home refeita."
   }
  ]
 }
