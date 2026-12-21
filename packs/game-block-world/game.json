@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "id": "block-world",
+  "version": 1,
+  "engine": "block-world",
+  "title": "BlockWorld",
+  "tagline": "Mundo de blocos sem fim: minere e construa com as mãos",
+  "howToPlay": [
+    "Picareta (1º espaço): segure a pinça no bloco para minerar",
+    "Com um bloco escolhido: uma pinça coloca o bloco na face mirada",
+    "Pince um espaço da barra para escolher; pince de novo para trocar o bloco",
+    "Andar: botão Andar, olhar para os pés por 1 s ou o analógico do controle",
+    "Degraus de 1 bloco sobem sozinhos · na água, ande olhando para cima",
+    "Sem mão: mira pelo centro · toque segurado minera, toque curto coloca",
+    "Controle: A minera/coloca · L1/R1 trocam o espaço · X anda · B pula · Y centraliza"
+  ],
+  "assets": []
+}
