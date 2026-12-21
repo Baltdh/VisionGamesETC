@@ -2,12 +2,12 @@
  "entries": [
   {
    "package": "com.baltdh.vrdisplay.g52test",
-   "versionCode": 1,
-   "versionName": "0.0.1-g52.169-5e7008b",
-   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v1-com.baltdh.vrdisplay.g52test/vrdisplay-1.1.apk",
-   "sha256": "a0d0ef2dfb777ffb690fe31fbe2b585447ed123b23b37371454141cbcad7e0f9",
+   "versionCode": 2,
+   "versionName": "0.0.2-g52.169-3851bbc",
+   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v2-com.baltdh.vrdisplay.g52test/vrdisplay-2.apk",
+   "sha256": "24f916185c8c9295eba036efe8811dff08fd230e26ecabb66e6edf48f79aae21",
    "size": 66297922,
-   "notes": "Primeira versão com a nova chave de assinatura. Botões maiores, loja, Ajustes › Atualizações, diagnósticos a cada minuto, Forest Trail mais leve e Home refeita."
+   "notes": "Melhora o reconhecimento da pose de arma (anelar e mínimo menos exigentes)."
   }
  ]
 }
