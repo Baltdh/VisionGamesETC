@@ -2,12 +2,12 @@
  "entries": [
   {
    "package": "com.baltdh.vrdisplay.g52test",
-   "versionCode": 3,
-   "versionName": "0.0.3-g52.169-96449ef",
-   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v3-com.baltdh.vrdisplay.g52test/vrdisplay-3.apk",
-   "sha256": "7196a3461dfc99916311b9a1f46cf39fc76d00be43be87644fad2cffbbd42dff",
-   "size": 66396198,
-   "notes": "Visão SBS da câmera VR nos jogos, lanterna no menu dos jogos, controle sem fechar o jogo, BlockWorld com mochila e fabricação, nova HUD em todas as abas."
+   "versionCode": 4,
+   "versionName": "0.0.4-g52.169-53534a94",
+   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v4-com.baltdh.vrdisplay.g52test/vrdisplay-4.apk",
+   "sha256": "eec29162098f7ac4b223b2ee2be9b8482e7e099d297a7e843457039d3cfee468",
+   "size": 66412582,
+   "notes": "Envio de diagnósticos corrigido, pose ✌ para andar também no BlockWorld, virar inclinando a cabeça em celulares sem giroscópio e desenho mais leve em celulares de entrada."
   }
  ]
 }
