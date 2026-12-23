@@ -2,12 +2,12 @@
  "entries": [
   {
    "package": "com.baltdh.vrdisplay.g52test",
-   "versionCode": 9,
-   "versionName": "0.0.9-g52.169-552f48b1",
-   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v9-com.baltdh.vrdisplay.g52test/vrdisplay-9.apk",
-   "sha256": "688ff3a7a70ebf818b5ab2eb44e51e8b1a2c0fc3f8e4e93072399eff7342547f",
-   "size": 84595509,
-   "notes": "Editor de personagens 3D, BlockWorld com jogo pelo Wi-Fi, rios, cavernas, vilas, chefes e máquinas, e mãos mais rápidas com o celular quente."
+   "versionCode": 13,
+   "versionName": "0.0.13-g52.169-c2c25e2c",
+   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v13-com.baltdh.vrdisplay.g52test/vrdisplay-13.apk",
+   "sha256": "e5e33810dfdcd99a7fa739b858ec64e7b732f206b69f6e2f65882a76519d5d7d",
+   "size": 55378405,
+   "notes": "Perfis de qualidade para cada celular, botão Relatar bug, Mesa de Cartas (pôquer e blackjack) e nova barra no modo VR. O app ficou menor."
   }
  ]
 }
