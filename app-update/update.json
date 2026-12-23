@@ -2,12 +2,12 @@
  "entries": [
   {
    "package": "com.baltdh.vrdisplay.g52test",
-   "versionCode": 13,
-   "versionName": "0.0.13-g52.169-c2c25e2c",
-   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v13-com.baltdh.vrdisplay.g52test/vrdisplay-13.apk",
-   "sha256": "e5e33810dfdcd99a7fa739b858ec64e7b732f206b69f6e2f65882a76519d5d7d",
-   "size": 55378405,
-   "notes": "Perfis de qualidade para cada celular, botão Relatar bug, Mesa de Cartas (pôquer e blackjack) e nova barra no modo VR. O app ficou menor."
+   "versionCode": 14,
+   "versionName": "0.0.14-g52.169-e56d3294",
+   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v14-com.baltdh.vrdisplay.g52test/vrdisplay-14.apk",
+   "sha256": "8d5487a32ac6cbe1837c4bf7697f9b27c02c906b309ef7ebf77549ee2222373d",
+   "size": 59231022,
+   "notes": "Rastreio das mãos corrigido. Botões do editor corrigidos em celulares menores, cenários 3D nos jogos, Floresta refeita e câmera que desacelera quando o celular esquenta."
   }
  ]
 }
