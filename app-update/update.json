@@ -2,12 +2,12 @@
  "entries": [
   {
    "package": "com.baltdh.vrdisplay.g52test",
-   "versionCode": 16,
-   "versionName": "0.0.16-g52.169-87856844",
-   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v16-com.baltdh.vrdisplay.g52test/vrdisplay-16.apk",
-   "sha256": "d6d54ddb8e139e9c8f9826af45212ae49ec23cf7c1359cd28e8e5960faa4d321",
-   "size": 63570624,
-   "notes": "Tela inicial nova, com o personagem no centro e 17 cenários. Mão mais rápida em celulares simples. Trilha da Floresta com copas e chão corrigidos."
+   "versionCode": 17,
+   "versionName": "0.0.17-g52.169-6ff05999",
+   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v17-com.baltdh.vrdisplay.g52test/vrdisplay-17.apk",
+   "sha256": "c91aa5a555f6f7a4e5c1f401d247847e654306db62493c444503899474ea06df",
+   "size": 64329592,
+   "notes": "Menu novo: listas para cima e para baixo, categorias para o lado. Ajustes numa janela só. Controle Bluetooth no BlockWorld e na Trilha. Luva mais ajustada aos dedos e imagem mais firme ao virar a cabeça."
   }
  ]
 }
