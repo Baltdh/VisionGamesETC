@@ -2,12 +2,12 @@
  "entries": [
   {
    "package": "com.baltdh.vrdisplay.g52test",
-   "versionCode": 14,
-   "versionName": "0.0.14-g52.169-e56d3294",
-   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v14-com.baltdh.vrdisplay.g52test/vrdisplay-14.apk",
-   "sha256": "8d5487a32ac6cbe1837c4bf7697f9b27c02c906b309ef7ebf77549ee2222373d",
-   "size": 59231022,
-   "notes": "Rastreio das mãos corrigido. Botões do editor corrigidos em celulares menores, cenários 3D nos jogos, Floresta refeita e câmera que desacelera quando o celular esquenta."
+   "versionCode": 15,
+   "versionName": "0.0.15-g52.169-1478e5ec",
+   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v15-com.baltdh.vrdisplay.g52test/vrdisplay-15.apk",
+   "sha256": "e83e767408387ea1556617518194f46ce213ca8f0aec94e5127811fabf21d178",
+   "size": 62331694,
+   "notes": "Teclado flutuante no modo VR: digite pressionando a tecla com o dedo, uma vez. Luva Transparente encaixada na mão, agora a padrão. Várias janelas presas na sala e rastreio melhor com a mão rápida."
   }
  ]
 }
