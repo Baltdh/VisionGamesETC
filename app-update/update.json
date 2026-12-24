@@ -2,12 +2,12 @@
  "entries": [
   {
    "package": "com.baltdh.vrdisplay.g52test",
-   "versionCode": 15,
-   "versionName": "0.0.15-g52.169-1478e5ec",
-   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v15-com.baltdh.vrdisplay.g52test/vrdisplay-15.apk",
-   "sha256": "e83e767408387ea1556617518194f46ce213ca8f0aec94e5127811fabf21d178",
-   "size": 62331694,
-   "notes": "Teclado flutuante no modo VR: digite pressionando a tecla com o dedo, uma vez. Luva Transparente encaixada na mão, agora a padrão. Várias janelas presas na sala e rastreio melhor com a mão rápida."
+   "versionCode": 16,
+   "versionName": "0.0.16-g52.169-87856844",
+   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v16-com.baltdh.vrdisplay.g52test/vrdisplay-16.apk",
+   "sha256": "d6d54ddb8e139e9c8f9826af45212ae49ec23cf7c1359cd28e8e5960faa4d321",
+   "size": 63570624,
+   "notes": "Tela inicial nova, com o personagem no centro e 17 cenários. Mão mais rápida em celulares simples. Trilha da Floresta com copas e chão corrigidos."
   }
  ]
 }
