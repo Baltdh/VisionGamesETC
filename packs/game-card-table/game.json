@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "id": "card-table",
+  "version": 1,
+  "engine": "card-table",
+  "title": "Mesa de Cartas",
+  "tagline": "Texas Hold'em e blackjack com as suas mãos: pegue as cartas, bata na mesa e aposte fichas de brincadeira",
+  "howToPlay": [
+    "Texas Hold'em: cada um recebe 2 cartas e a mesa abre mais 5: três no flop, uma no turn e uma no river.",
+    "Vence a melhor mão de 5 cartas, ou quem fizer todos os outros desistirem.",
+    "Da maior para a menor: royal flush, straight flush, quadra, full house, flush, sequência, trinca, dois pares, par e carta alta.",
+    "O botão D gira a cada mão. Depois dele vêm o small blind e o big blind, que começam apostando.",
+    "Pegue as suas cartas com a pinça, ou fechando a mão, para ver. Solte perto de você para guardar.",
+    "Dois tapas na mesa passam a vez. Se alguém aumentou, não dá para passar: pague, aumente ou desista.",
+    "Para pagar ou aumentar, pegue as fichas e leve até o meio da mesa. Os botões − e + mudam o valor.",
+    "Para desistir, pegue as cartas e jogue no meio da mesa. Dá dois segundos para pegar de volta.",
+    "Blackjack: leve fichas até o círculo e dê dois tapas. Puxe uma carta do baralho para pedir; dois tapas param.",
+    "Sem as mãos, toque e arraste na tela. No controle: A joga, B desiste, X aumenta, L1 e R1 mudam o valor.",
+    "As fichas são de brincadeira: não valem dinheiro e nunca são vendidas."
+  ],
+  "assets": []
+}
