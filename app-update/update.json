@@ -2,12 +2,12 @@
  "entries": [
   {
    "package": "com.baltdh.vrdisplay.g52test",
-   "versionCode": 19,
-   "versionName": "0.0.19",
-   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v19-com.baltdh.vrdisplay.g52test/vrdisplay-19.apk",
-   "sha256": "2c86524c7be677dd3cb784448aa7c329328901ec550f42b732121efa147fb1dc",
-   "size": 65457094,
-   "notes": "Versão 19 do Vr-Display."
+   "versionCode": 20,
+   "versionName": "0.0.20",
+   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v20-com.baltdh.vrdisplay.g52test/vrdisplay-20.apk",
+   "sha256": "a6af62c7b7b470bd68e3cf950b4778bc7705cb938dee3c64189909f1160a5cba",
+   "size": 65891444,
+   "notes": "Mesa de Cartas não fecha mais ao abrir. Social, loja e editor com visual novo em tela cheia. Roupas não ficam mais umas por cima das outras. Personagem mais fluido. Cursor com raio e toque do indicador. Fabricação, mochila e blocos novos no Mundo de Blocos."
   }
  ]
 }
