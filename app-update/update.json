@@ -2,12 +2,12 @@
  "entries": [
   {
    "package": "com.baltdh.vrdisplay.g52test",
-   "versionCode": 21,
-   "versionName": "0.0.21",
-   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v21-com.baltdh.vrdisplay.g52test/vrdisplay-21.apk",
-   "sha256": "b9aeec21d9810d8d83d0404a63848e6238969f38efd34cd189ee2cea5534cbb7",
+   "versionCode": 22,
+   "versionName": "0.0.22",
+   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v22-com.baltdh.vrdisplay.g52test/vrdisplay-22.apk",
+   "sha256": "8c9cd67c53797d41e10a4a226dc3f7ec8109204af0127baefeb3c9af56a1662e",
    "size": 66813118,
-   "notes": "Criador de mundos em 3D, em tela cheia. Luva transparente recortada da própria câmera, sem pontos soltos. Mais roupas para o personagem, que ganhou equilíbrio e movimentos novos. Capacete, calça, botas e bancadas no Mundo de Blocos."
+   "notes": "Mãos mais seguras: o que você segura não pula para a outra mão, tirar a mão da câmera não clica mais em botão, e o clique sai onde a mão está. Duas mãos voltam a funcionar no Mundo de Blocos."
   }
  ]
 }
