@@ -2,12 +2,12 @@
  "entries": [
   {
    "package": "com.baltdh.vrdisplay.g52test",
-   "versionCode": 23,
-   "versionName": "0.0.23",
-   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v23-com.baltdh.vrdisplay.g52test/vrdisplay-23.apk",
-   "sha256": "b1035c21dbcc13afc1faa439c2ba040daa7fab85e6c15e4ada380a4ce649d6df",
-   "size": 66813118,
-   "notes": "Cubos de 1 metro na sala para medir a distância das janelas, luva com os vãos entre os dedos mais abertos, personagem da tela inicial mais nítido e leve, e o dedo volta a girar a visão no Mundo de Blocos."
+   "versionCode": 24,
+   "versionName": "0.0.24",
+   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v24/vrdisplay-24.apk",
+   "sha256": "d0969e9e48447c812d078006910733dd18157a0dd17a2e0ced2f259f7ec51fb8",
+   "size": 70840108,
+   "notes": "A mão virou controle no modo VR: punho para baixo é mouse, com relógio e bateria; palma para cima mostra a luz, a pinça clica e fechar a mão abre o menu. Na Trilha e no Mundo de Blocos, fechar a mão na palma abre a mochila. Cursor, clique, relógio e luz à escolha, luva mais fina, janelas dentro dos jogos, controle VR Box no modo mouse e apps do celular no VR (em teste). Personagem com movimentos mais naturais, e editor com escultura do rosto, tatuagens e sorteio."
   }
  ]
 }
