@@ -2,12 +2,12 @@
  "entries": [
   {
    "package": "com.baltdh.vrdisplay.g52test",
-   "versionCode": 24,
-   "versionName": "0.0.24",
-   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v24/vrdisplay-24.apk",
-   "sha256": "d0969e9e48447c812d078006910733dd18157a0dd17a2e0ced2f259f7ec51fb8",
-   "size": 70840108,
-   "notes": "A mão virou controle no modo VR: punho para baixo é mouse, com relógio e bateria; palma para cima mostra a luz, a pinça clica e fechar a mão abre o menu. Na Trilha e no Mundo de Blocos, fechar a mão na palma abre a mochila. Cursor, clique, relógio e luz à escolha, luva mais fina, janelas dentro dos jogos, controle VR Box no modo mouse e apps do celular no VR (em teste). Personagem com movimentos mais naturais, e editor com escultura do rosto, tatuagens e sorteio."
+   "versionCode": 25,
+   "versionName": "0.0.25",
+   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v25/vrdisplay-25.apk",
+   "sha256": "1b95bbc1f81fc0b8e63a3ff753503ef9b2b6204b31c72a7b3cc7b599d3beb3ff",
+   "size": 70807340,
+   "notes": "Mão sem contorno nas janelas do modo VR: ela não pega mais o cenário. Em Ajustes, Mãos, escolha entre Invisível, Esqueleto e Holograma. O clique com o punho fechado ficou mais certeiro."
   }
  ]
 }
