@@ -2,12 +2,12 @@
  "entries": [
   {
    "package": "com.baltdh.vrdisplay.g52test",
-   "versionCode": 20,
-   "versionName": "0.0.20",
-   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v20-com.baltdh.vrdisplay.g52test/vrdisplay-20.apk",
-   "sha256": "a6af62c7b7b470bd68e3cf950b4778bc7705cb938dee3c64189909f1160a5cba",
-   "size": 65891444,
-   "notes": "Mesa de Cartas não fecha mais ao abrir. Social, loja e editor com visual novo em tela cheia. Roupas não ficam mais umas por cima das outras. Personagem mais fluido. Cursor com raio e toque do indicador. Fabricação, mochila e blocos novos no Mundo de Blocos."
+   "versionCode": 21,
+   "versionName": "0.0.21",
+   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v21-com.baltdh.vrdisplay.g52test/vrdisplay-21.apk",
+   "sha256": "b9aeec21d9810d8d83d0404a63848e6238969f38efd34cd189ee2cea5534cbb7",
+   "size": 66813118,
+   "notes": "Criador de mundos em 3D, em tela cheia. Luva transparente recortada da própria câmera, sem pontos soltos. Mais roupas para o personagem, que ganhou equilíbrio e movimentos novos. Capacete, calça, botas e bancadas no Mundo de Blocos."
   }
  ]
 }
