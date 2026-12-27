@@ -2,12 +2,12 @@
  "entries": [
   {
    "package": "com.baltdh.vrdisplay.g52test",
-   "versionCode": 27,
-   "versionName": "0.0.27",
-   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v27/vrdisplay-27.apk",
-   "sha256": "9d02e22eac6366eeba1c58f1a4edd3efc7fa805d8143cd99c76de24b2969b603",
+   "versionCode": 28,
+   "versionName": "0.0.28",
+   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v28/vrdisplay-28.apk",
+   "sha256": "a8da410cdfe907a537f379118ce7640d4c0c1499f47c8796ef93f621182b16a3",
    "size": 70873394,
-   "notes": "Luvas contínuas, cursor por intenção de gesto, relógio e temas no VR; novo visual de Ajustes, barra, janelas e navegador, melhorias nos puzzles e estúdio, ARCore atualizado. APK assinado pela mesma chave; 122 testes passaram."
+   "notes": "Luva translúcida contínua em seis cores, esqueleto de 21 pontos com calibração, relógio independente do cursor e alternância por poses, avatar com animação econômica e recuperação de lentidão. APK assinado; 87 testes direcionados aprovados. Validação física pendente."
   }
  ]
 }
