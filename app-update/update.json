@@ -2,12 +2,12 @@
  "entries": [
   {
    "package": "com.baltdh.vrdisplay.g52test",
-   "versionCode": 29,
-   "versionName": "0.0.29",
-   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v29/vrdisplay-29.apk",
-   "sha256": "3bfb71fd211a5900bdbd63675be686ea5c9ebda48f3a8a99b265ed485a12029f",
-   "size": 70828139,
-   "notes": "21 luvas temáticas sem molde contínuo visível; referência invisível para mira, sem alterar o reconhecimento da pinça. Janelas com profundidade 1:1 opcional, giro e encaixe direto. APK assinado; 347 testes direcionados aprovados. Validação física pendente."
+   "versionCode": 30,
+   "versionName": "0.0.30",
+   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v30/vrdisplay-30.apk",
+   "sha256": "356460be2bf61e7b7499de5547170cf46b0d4e66558214bea9e85204e0f22cd8",
+   "size": 71127841,
+   "notes": "Roupas, armaduras e cabelos novos; 12 estilos XR opcionais, rastreio, Meu Passo, Meu Mundo, Criador de Jogos e menu inicial. Física capilar dinâmica experimental desativada. APK assinado com R8; 330 testes direcionados aprovados, 6 falhas preexistentes, 73 capturas puladas. Validação física pendente."
   }
  ]
 }
