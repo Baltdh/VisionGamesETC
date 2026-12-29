@@ -2,12 +2,12 @@
  "entries": [
   {
    "package": "com.baltdh.vrdisplay.g52test",
-   "versionCode": 31,
-   "versionName": "0.0.31",
-   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v31/vrdisplay-31-g52test.apk",
-   "sha256": "7b84930e9a1615369c0b7ca2386768793ad8a41e2a722a8d6266eb51829fe776",
-   "size": 71521057,
-   "notes": "Meu Mundo 12A, Oficina de Ecos/SBS, roupas e avatares, proteção térmica e correção de pulso. Mesmo pacote e certificado da 0.0.30, R8 e lint vital aprovados. Versão de teste; validação física pendente."
+   "versionCode": 32,
+   "versionName": "0.0.32",
+   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v32/vrdisplay-32-g52test.apk",
+   "sha256": "b17ae8925803d5dc7462b710cd8d341567c15eae558be10d30c03b7e70784b64",
+   "size": 71656225,
+   "notes": "Teste Moto G52: rastreio, luvas visuais, janelas, controles BlockWorld e Meu Mundo/entrada VR. 3.690 testes aprovados, R8 e lint vital aprovados. Lint completo legado conhecido; validação física pendente. Mesmo certificado da 31."
   },
   {
    "package": "com.baltdh.vrdisplay",
