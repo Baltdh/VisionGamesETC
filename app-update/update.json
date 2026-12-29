@@ -2,12 +2,12 @@
  "entries": [
   {
    "package": "com.baltdh.vrdisplay.g52test",
-   "versionCode": 30,
-   "versionName": "0.0.30",
-   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v30/vrdisplay-30.apk",
-   "sha256": "356460be2bf61e7b7499de5547170cf46b0d4e66558214bea9e85204e0f22cd8",
-   "size": 71127841,
-   "notes": "Roupas, armaduras e cabelos novos; 12 estilos XR opcionais, rastreio, Meu Passo, Meu Mundo, Criador de Jogos e menu inicial. Física capilar dinâmica experimental desativada. APK assinado com R8; 330 testes direcionados aprovados, 6 falhas preexistentes, 73 capturas puladas. Validação física pendente."
+   "versionCode": 31,
+   "versionName": "0.0.31",
+   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v31/vrdisplay-31-g52test.apk",
+   "sha256": "7b84930e9a1615369c0b7ca2386768793ad8a41e2a722a8d6266eb51829fe776",
+   "size": 71521057,
+   "notes": "Meu Mundo 12A, Oficina de Ecos/SBS, roupas e avatares, proteção térmica e correção de pulso. Mesmo pacote e certificado da 0.0.30, R8 e lint vital aprovados. Versão de teste; validação física pendente."
   },
   {
    "package": "com.baltdh.vrdisplay",
