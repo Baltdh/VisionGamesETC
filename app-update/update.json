@@ -8,6 +8,15 @@
    "sha256": "356460be2bf61e7b7499de5547170cf46b0d4e66558214bea9e85204e0f22cd8",
    "size": 71127841,
    "notes": "Roupas, armaduras e cabelos novos; 12 estilos XR opcionais, rastreio, Meu Passo, Meu Mundo, Criador de Jogos e menu inicial. Física capilar dinâmica experimental desativada. APK assinado com R8; 330 testes direcionados aprovados, 6 falhas preexistentes, 73 capturas puladas. Validação física pendente."
+  },
+  {
+   "package": "com.baltdh.vrdisplay",
+   "versionCode": 31,
+   "versionName": "0.0.31",
+   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v31/vrdisplay-31.apk",
+   "sha256": "1389b95e4f24ee4bab2c69b9c31c8632fd8d5fc6b8ff1b4cbdbe1b544b6de37e",
+   "size": 71516574,
+   "notes": "Versão de teste pública: Meu Mundo 12A, Oficina de Ecos/SBS, roupas, proteção térmica e correção do pulso. APK oficial assinado; validação física pendente."
   }
  ]
 }
