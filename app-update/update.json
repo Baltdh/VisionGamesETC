@@ -2,21 +2,21 @@
  "entries": [
   {
    "package": "com.baltdh.vrdisplay.g52test",
-   "versionCode": 34,
-   "versionName": "0.0.34",
-   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v34/vrdisplay-34-g52test.apk",
-   "sha256": "9dd4d7a05250a786fb430b28e1dd7d70d51ad3241cc5853f9e6d0963b49ee49a",
-   "size": 71721761,
-   "notes": "Teste Moto G52: controles e estabilidade BlockWorld, seleção de partidas, HUD e autonomia do Meu Mundo. 3.760 testes aprovados, 0 falhas, 235 skips legados; R8 e lintVital aprovados, lint completo sem novas ocorrências. Certificado compatível com APK33; teste físico pendente."
+   "versionCode": 35,
+   "versionName": "0.0.35",
+   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v35/vrdisplay-35-g52test.apk",
+   "sha256": "8e841060c7509e862d394475b39ec890314868913c629568de8fa6cc7c36e348",
+   "size": 71733662,
+   "notes": "Teste Moto G52: HUD e controles BlockWorld, mochila, agachar, mira contextual; interações domésticas Meu Mundo e proteção de rastreio RT09J. 3.850 testes aprovados, 235 ignorados legados, zero falhas; R8/lintVital aprovados, lint sem novos apontamentos, assinatura compatível. Teste físico pendente."
   },
   {
    "package": "com.baltdh.vrdisplay",
-   "versionCode": 34,
-   "versionName": "0.0.34",
-   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v34/vrdisplay-34.apk",
-   "sha256": "e28e3f657c1303db8aeb0312ef1b9b676726df197764d803d9e366727d2beced",
-   "size": 71700894,
-   "notes": "Versão oficial Android compatível: correções de controles, câmera, SBS, corrida, giroscópio, terreno e multiplayer do BlockWorld; seleção de partidas, entrada, HUD e autonomia do Meu Mundo. 3.760 testes aprovados, zero falhas e 235 skips legados; lint sem novas ocorrências, R8 e lintVital concluídos. Assinatura compatível com versões oficiais anteriores."
+   "versionCode": 35,
+   "versionName": "0.0.35",
+   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v35/vrdisplay-35.apk",
+   "sha256": "f6accb85d6997e231c702cd11d6ba08806ebbd23d24bdee414df71475396dda8",
+   "size": 71733662,
+   "notes": "Versão oficial Android compatível: HUD e controles BlockWorld, mochila, agachar, mira contextual; interações domésticas Meu Mundo e proteção de rastreio RT09J. 3.850 testes aprovados, 235 ignorados legados, zero falhas; R8/lintVital aprovados, lint sem novos apontamentos, assinatura compatível. Teste físico pendente."
   }
  ]
 }
