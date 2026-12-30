@@ -2,12 +2,12 @@
  "entries": [
   {
    "package": "com.baltdh.vrdisplay.g52test",
-   "versionCode": 32,
-   "versionName": "0.0.32",
-   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v32/vrdisplay-32-g52test.apk",
-   "sha256": "b17ae8925803d5dc7462b710cd8d341567c15eae558be10d30c03b7e70784b64",
-   "size": 71656225,
-   "notes": "Teste Moto G52: rastreio, luvas visuais, janelas, controles BlockWorld e Meu Mundo/entrada VR. 3.690 testes aprovados, R8 e lint vital aprovados. Lint completo legado conhecido; validação física pendente. Mesmo certificado da 31."
+   "versionCode": 33,
+   "versionName": "0.0.33",
+   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v33/vrdisplay-33-g52test.apk",
+   "sha256": "acca413f59858cb6ec2673f3cc75ee03833a17a9e0eae09f4caa452202801914",
+   "size": 71606874,
+   "notes": "Teste Moto G52: integração BlockWorld 1.0, controles, comércio, persistência, multiplayer, correções de mãos/janelas e entrada Meu Mundo. 3.749 testes aprovados, 0 falhas; R8 e lintVital aprovados. Lint completo legado conhecido; teste físico pendente. Certificado compatível com APK32."
   },
   {
    "package": "com.baltdh.vrdisplay",
