@@ -11,12 +11,12 @@
   },
   {
    "package": "com.baltdh.vrdisplay",
-   "versionCode": 31,
-   "versionName": "0.0.31",
-   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v31/vrdisplay-31.apk",
-   "sha256": "1389b95e4f24ee4bab2c69b9c31c8632fd8d5fc6b8ff1b4cbdbe1b544b6de37e",
-   "size": 71516574,
-   "notes": "Versão de teste pública: Meu Mundo 12A, Oficina de Ecos/SBS, roupas, proteção térmica e correção do pulso. APK oficial assinado; validação física pendente."
+   "versionCode": 34,
+   "versionName": "0.0.34",
+   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v34/vrdisplay-34.apk",
+   "sha256": "e28e3f657c1303db8aeb0312ef1b9b676726df197764d803d9e366727d2beced",
+   "size": 71700894,
+   "notes": "Versão oficial Android compatível: correções de controles, câmera, SBS, corrida, giroscópio, terreno e multiplayer do BlockWorld; seleção de partidas, entrada, HUD e autonomia do Meu Mundo. 3.760 testes aprovados, zero falhas e 235 skips legados; lint sem novas ocorrências, R8 e lintVital concluídos. Assinatura compatível com versões oficiais anteriores."
   }
  ]
 }
