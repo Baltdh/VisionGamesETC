@@ -11,12 +11,12 @@
   },
   {
    "package": "com.baltdh.vrdisplay",
-   "versionCode": 35,
-   "versionName": "0.0.35",
-   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v35/vrdisplay-35.apk",
-   "sha256": "f6accb85d6997e231c702cd11d6ba08806ebbd23d24bdee414df71475396dda8",
-   "size": 71733662,
-   "notes": "Versão oficial Android compatível: HUD e controles BlockWorld, mochila, agachar, mira contextual; interações domésticas Meu Mundo e proteção de rastreio RT09J. 3.850 testes aprovados, 235 ignorados legados, zero falhas; R8/lintVital aprovados, lint sem novos apontamentos, assinatura compatível. Teste físico pendente."
+   "versionCode": 36,
+   "versionName": "0.0.36",
+   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v36/vrdisplay-36.apk",
+   "sha256": "a25745651891815f601bc6737ed9f2f1f49d54b333dc9bbc30852df4b149e0a9",
+   "size": 93533340,
+   "notes": "Cidade V7 e casa inicial gratuita, fabricação 2×2, controles e luvas 3D opcionais; 3.972 testes aprovados, 235 ignorados legados, zero falhas. R8, lintVital e assinatura compatível verificados. Validação física pendente."
   }
  ]
 }
