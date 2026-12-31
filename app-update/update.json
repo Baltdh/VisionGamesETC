@@ -2,12 +2,12 @@
  "entries": [
   {
    "package": "com.baltdh.vrdisplay.g52test",
-   "versionCode": 35,
-   "versionName": "0.0.35",
-   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v35/vrdisplay-35-g52test.apk",
-   "sha256": "8e841060c7509e862d394475b39ec890314868913c629568de8fa6cc7c36e348",
-   "size": 71733662,
-   "notes": "Teste Moto G52: HUD e controles BlockWorld, mochila, agachar, mira contextual; interações domésticas Meu Mundo e proteção de rastreio RT09J. 3.850 testes aprovados, 235 ignorados legados, zero falhas; R8/lintVital aprovados, lint sem novos apontamentos, assinatura compatível. Teste físico pendente."
+   "versionCode": 36,
+   "versionName": "0.0.36",
+   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v36/vrdisplay-36.apk",
+   "sha256": "a25745651891815f601bc6737ed9f2f1f49d54b333dc9bbc30852df4b149e0a9",
+   "size": 93533340,
+   "notes": "MIGRAÇÃO ÚNICA: instale e abra o VR Display oficial 36 (novo aplicativo). Confirme que ele funciona e então desinstale manualmente o G52 Test antigo pelo Android. Não haverá outra variante de teste. Este é o mesmo APK oficial, não uma atualização do pacote de teste."
   },
   {
    "package": "com.baltdh.vrdisplay",
