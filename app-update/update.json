@@ -1,15 +1,6 @@
 {
  "entries": [
   {
-   "package": "com.baltdh.vrdisplay.g52test",
-   "versionCode": 36,
-   "versionName": "0.0.36",
-   "url": "https://github.com/Baltdh/VisionGamesETC/releases/download/app-v36/vrdisplay-36.apk",
-   "sha256": "a25745651891815f601bc6737ed9f2f1f49d54b333dc9bbc30852df4b149e0a9",
-   "size": 93533340,
-   "notes": "MIGRAÇÃO ÚNICA: instale e abra o VR Display oficial 36 (novo aplicativo). Confirme que ele funciona e então desinstale manualmente o G52 Test antigo pelo Android. Não haverá outra variante de teste. Este é o mesmo APK oficial, não uma atualização do pacote de teste."
-  },
-  {
    "package": "com.baltdh.vrdisplay",
    "versionCode": 36,
    "versionName": "0.0.36",
